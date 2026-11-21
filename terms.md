@@ -1,6 +1,6 @@
 # SpectraLab Terms of Use
 
-_Last updated: October 7, 2026_
+_Draft for SpectraLab 1.1.0 (113) — not yet published. Prepared November 21, 2026._
 
 These Terms of Use govern your use of SpectraLab, a paranormal investigation and evidence-analysis application published by DAEDALUS.
 
@@ -22,22 +22,9 @@ Do not use the application to:
 
 ## 3. Free and Pro access
 
-SpectraLab may provide a free version supported by rewarded advertising and optional Pro access.
+SpectraLab has no advertisements. Free users may create an unlimited number of investigations using basic sensor, EVP, photo and video tools, without an automatic investigation expiry.
 
-Pro access may be provided through:
-- Google Play subscriptions;
-- Google Play promotional mechanisms;
-- signed owner, tester, or partner passes issued by DAEDALUS.
-
-Features, limits, and pricing may evolve over time.
-
-For Free users, closed investigations are retained in SpectraLab for 15 days after closure and are then automatically deleted with their associated app-managed evidence. Pro users and users with an active signed Owner, Tester, or Partner pass are not subject to this automatic 15-day retention limit. Exported copies saved outside SpectraLab remain under the user's control.
-
-## 4. First investigation and promotional access
-
-SpectraLab may provide temporary or promotional access to Pro features, including an introductory Pro investigation or partner/tester access.
-
-Such access may be limited, changed, or withdrawn where required for technical, security, legal, or commercial reasons.
+Pro access is required to generate, save or share investigation PDF reports, open the investigations and evidence management area, use mapping, connect to the desktop application and access photo/audio/video labs and advanced analysis. Pro access is verified by a Google Play subscription or a signed owner, tester or partner pass issued by DAEDALUS. Features and prices are displayed before purchase and may evolve.
 
 ## 5. Google Play subscriptions
 
@@ -45,11 +32,9 @@ Subscriptions purchased through Google Play are billed and managed by Google Pla
 
 Cancellation, renewal, payment methods, and refunds are subject to Google Play's applicable rules and your account settings.
 
-## 6. Advertising
+## 6. No advertising
 
-The free version may use rewarded advertising to unlock certain passive or non-critical features temporarily.
-
-Advertising is not intended to be shown during an active investigation.
+SpectraLab does not display banner ads, rewarded ads, interstitials or other advertising in either Free or Pro.
 
 ## 7. User content
 

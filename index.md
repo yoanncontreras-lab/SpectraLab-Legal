@@ -5,6 +5,6 @@ Official legal information for SpectraLab.
 - [Privacy Policy](privacy.md)
 - [Terms of Use](terms.md)
 
-Contact: **yoann.contreras@proton.me**
+Contact: **daedalus.staff@proton.me**
 
 Publisher: **DAEDALUS**

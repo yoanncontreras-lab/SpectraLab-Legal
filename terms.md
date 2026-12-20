@@ -93,6 +93,6 @@ These Terms may be updated when the application, legal requirements, or third-pa
 
 For questions about SpectraLab or these Terms:
 
-**yoann.contreras@proton.me**
+**daedalus.staff@proton.me**
 
 Publisher: **DAEDALUS**

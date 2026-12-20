@@ -83,6 +83,6 @@ This policy may be updated when SpectraLab features, legal requirements, or thir
 
 For privacy questions or requests relating to SpectraLab, contact:
 
-**yoann.contreras@proton.me**
+**daedalus.staff@proton.me**
 
 Publisher: **DAEDALUS**
